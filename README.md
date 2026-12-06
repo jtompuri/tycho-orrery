@@ -6,6 +6,8 @@ A 3D brass orrery of Tycho Brahe's geo-heliocentric system (1588), in one HTML f
 
 See also the [brass orrery](https://jtompuri.github.io/brass-orrery/), a classic heliocentric orrery made the same way.
 
+All the orreries, including two newer versions built with more tools and several rounds of feedback, are collected at [jtompuri.github.io/orreries](https://jtompuri.github.io/orreries/).
+
 The Earth sits still at the centre. A carrier arm turns the Sun around the Earth once a year, and the planets circle the Sun on arms driven through gear trains on the carrier. Glowing trails show each planet's path as seen from Earth, including its backward loops.
 
 ## Controls
